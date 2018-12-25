@@ -6,7 +6,8 @@ https://github.com/2dust/AndroidLibV2rayLite
 https://github.com/shawn1m/overture
 
 Configuration example : Enable local DNS
-```{
+```
+{
 	"dns": {
 		"servers": [{
 			"address": "127.0.0.1",
