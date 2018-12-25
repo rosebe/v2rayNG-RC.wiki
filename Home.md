@@ -87,4 +87,5 @@ Configuration example : Enable local DNS
 		"strategy": "rules"
 	}
 }
+
 ```
