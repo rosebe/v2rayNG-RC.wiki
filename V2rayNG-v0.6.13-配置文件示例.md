@@ -1,4 +1,4 @@
-Use the new V2rayCoreDNS
+Configuration example : Use the new V2rayCoreDNS
 
 ```
 {
