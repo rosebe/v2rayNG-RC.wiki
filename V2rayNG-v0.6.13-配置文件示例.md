@@ -1,3 +1,5 @@
+Use the new V2rayCoreDNS
+
 ```
 {
   "dns": {
